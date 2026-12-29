@@ -23,14 +23,14 @@
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
     "@tauri-apps/api": "^2.12.4",
-    "axios": "^1.21.1",
+    "axios": "^1.23.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0"
   },
   "overrides": {
     "@tailwindcss/typography": {
-      "postcss-selector-parser": "^7.1.6"
+      "postcss-selector-parser": "^7.2.1"
     }
   },
   "devDependencies": {
@@ -38,6 +38,6 @@
     "@tauri-apps/cli": "^2.12.3",
     "@vitejs/plugin-react": "^6.1.2",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.4"
+    "vite": "^8.4.6"
   }
 }
